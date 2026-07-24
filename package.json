@@ -33,7 +33,7 @@
     "koa-logger": "^3.2.1",
     "pg": "^8.14.1",
     "reflect-metadata": "^0.2.2",
-    "typeorm": "^0.3.22",
+    "typeorm": "^0.3.31",
     "winston": "^3.17.0"
   },
   "devDependencies": {
